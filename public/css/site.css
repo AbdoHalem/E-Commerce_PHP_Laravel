@@ -1,0 +1,27 @@
+:root {
+    --bs-border-radius: .3rem;
+    --bs-body-color: #212529;
+}
+
+.navbar .nav-link { color: var(--bs-body-color); }
+.navbar .nav-link:hover { color: var(--bs-primary); }
+.product-photo { height: 200px; object-fit: contain; }
+.detail-photo { max-height: 440px; object-fit: contain; }
+.thumbnail { width: 64px; height: 64px; object-fit: contain; }
+.price { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.quantity { width: 5.5rem; }
+.form-panel { max-width: 40rem; margin-inline: auto; }
+.auth-panel { max-width: 28rem; margin: 2rem auto; }
+.table > :is(thead, tbody) > tr > :is(td, th) { vertical-align: middle; padding: .8rem; }
+h1 { font-size: clamp(1.5rem, 3.5vw, 2rem); margin-bottom: 1.5rem; }
+h2 { font-size: 1.25rem; }
+.card { overflow-wrap: anywhere; }
+.description { white-space: pre-line; }
+
+@media (max-width: 767.98px) {
+    .filters { flex-direction: row; overflow-x: auto; white-space: nowrap; }
+    .filters .list-group-item { border-width: 1px; border-radius: 0; }
+    .filters .list-group-item + .list-group-item { border-left-width: 0; }
+    .navbar-collapse { padding-top: .5rem; }
+    .auth-panel { margin-top: 0; }
+}
