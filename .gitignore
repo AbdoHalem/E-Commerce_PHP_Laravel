@@ -17,6 +17,21 @@ public_html/hot
 
 storage/*.key
 .env
+.env.*
+!/.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+credentials.json
+credentials.*.json
+secrets.json
+secrets.*.json
+/.secrets/
+/.aws/
+/.ssh/
 Homestead.yaml
 Homestead.json
 /.vagrant
@@ -25,7 +40,22 @@ Homestead.json
 
 /public/build
 /storage/pail
-.env.backup
-.env.production
 .phpactor.json
 auth.json
+
+*.log
+.DS_Store
+/.codex/*
+!/.codex/skills/
+/.codex/skills/*
+!/.codex/skills/laravel-enterprise/
+/.codex/skills/laravel-enterprise/*
+!/.codex/skills/laravel-enterprise/SKILL.md
+/.cursor/
+/.idea
+/.nova
+/.vscode
+/.zed
+/public/fonts-manifest.dev.json
+_ide_helper.php
+Thumbs.db
